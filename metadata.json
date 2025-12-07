@@ -1,0 +1,7 @@
+{
+  "name": "Copy of IELTS Master Pro",
+  "description": "A comprehensive IELTS Speaking practice application featuring daily curated content, AI-powered grading with pronunciation analysis, and an integrated vocabulary builder.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
